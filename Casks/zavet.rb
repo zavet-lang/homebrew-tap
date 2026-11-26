@@ -4,21 +4,21 @@ cask "zavet" do
 
   on_macos do
     on_arm do
-      sha256 "8a083e223cbf9f4be2a4626fe5f960509c8deda306fd541aff7619ab09242648"
+      sha256 "8a72c0670ccce68465b4460cedaf66785d1b36f54f9964200ed939faba39b647"
       url "https://github.com/zavet-lang/zavet/releases/download/v#{version}/zavet_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c8c9c2ee4db5bb2c1f8bf7d12c26150dcbf9ce74f7135cfadc24abd74667df43"
+      sha256 "762192ac6f9008b6327d10e3653092d3dd15ef99d528284872d46355700ed78a"
       url "https://github.com/zavet-lang/zavet/releases/download/v#{version}/zavet_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "bb5149bcc63f95c22512cc8766c45c10fe16396eea30247a026c8ea9279f29c0"
+      sha256 "ca6f0b4b0c51e688631fcf78846e27c60f663fa44c2376f9485de5873e936fc2"
       url "https://github.com/zavet-lang/zavet/releases/download/v#{version}/zavet_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "48ba8527083a2776ad2f8de1ecb74fbaa427bfe44bef83b373b7d990b733a5eb"
+      sha256 "89ed4792b6e279febe72e7eea4ffb294a562f6d75ce81323878a7c3b350573f6"
       url "https://github.com/zavet-lang/zavet/releases/download/v#{version}/zavet_#{version}_linux_amd64.tar.gz"
     end
   end
